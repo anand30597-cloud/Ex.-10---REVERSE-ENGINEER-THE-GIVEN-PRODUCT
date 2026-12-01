@@ -35,8 +35,8 @@
 <img width="1022" height="766" alt="Screenshot 2026-12-01 164654" src="https://github.com/user-attachments/assets/18d517b1-d3a1-4d7b-b14f-231fc0895c7e" />
 
 
-### Name: HARSANTH V
-### Register Number: 26018677
+### Name: Gopinath n
+### Register Number: 26007691
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
